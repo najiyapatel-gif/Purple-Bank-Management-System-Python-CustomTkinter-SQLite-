@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# Purple-Bank-Management-System-Python-CustomTkinter-SQLite-
+Python-based Bank Management System with GUI using CustomTkinter and SQLite. Includes login, transactions, admin panel, and real-time balance updates.
+>>>>>>> bea38b764715f0094dcd8009fd58d6f0edbf3afc
 # 🏦 Purple Bank Management System
 
 A modern **Bank Management System** built using **Python, CustomTkinter, and SQLite3**.  
