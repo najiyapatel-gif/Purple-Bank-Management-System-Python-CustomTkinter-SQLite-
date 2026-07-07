@@ -94,7 +94,7 @@ Passionate about Python, AI & Software Development
 ✔ Real-world banking simulation
 ✔ Clean GUI design
 ✔ Database integration
-✔ Perfect for college + resume projects
+
 
 
 
